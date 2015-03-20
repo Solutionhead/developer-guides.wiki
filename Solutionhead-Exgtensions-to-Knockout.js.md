@@ -1,6 +1,7 @@
 # Custom Observables
 ## observableWithLookup
 `Depends on knockout.3.2`
+
 The purpose of this knockout extension is to simplify the binding of select lists that have an `options` property which is asynchronously loaded. 
 
 **Scenario**
