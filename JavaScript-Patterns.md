@@ -32,6 +32,7 @@ Consumption of the exported module:
     
     function SampleViewModel() {
         var self = this;
+        var secret = "don't tell";
 
         // construct a new SampleModel instance
         this.model = new model();
@@ -40,3 +41,5 @@ Consumption of the exported module:
     }
 
     module.exports = SampleViewModel;
+
+Note that not all variables should be exposed via the `module.exports`. Where ever possible, variables should be privately scoped to the inner function context as is exemplified by the variable `secret` above.
