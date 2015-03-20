@@ -5,6 +5,7 @@
 The purpose of this knockout extension is to simplify the binding of select lists that have an `options` property which is asynchronously loaded. 
 
 **Scenario**
+
 Consider the following `select` binding:
 
 ``<select data-bind="value: selectedValue, options: selectOptions" />``
@@ -53,9 +54,10 @@ A single `ko.observable` object is returned with the following properties attach
 ###Notes
 * If the observable array already has values when the `observableWithLookup` is instantiated, then the value is instantly set.
 * **Be sure to clean up after yourself! Remember to call `dispose` on the resulting observable object.**
-# numericObservable
 
-# dateObservable
+## numericObservable
+
+## dateObservable
 
 # PagedDataHelper
 
